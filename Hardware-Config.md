@@ -7,7 +7,7 @@ Welcome to the macOS-MAG-B560M-MORTAR-WiFi wiki!
 * 显卡    ：磐镭 RX5500XT 8G ，Navi 14 核心，PCI4.0-16X ，218mm 长，8针供电 ，显卡功耗 130W ，DP*3 + HDMI*1
 * 电源    ：先马全模组 600W
 * 无线    ：奋威 T919 ，1300+450 ，蓝牙 4.0 ，PCI，4天线
-* 硬盘1   : 海康威视 SSD 固态硬盘 M.2,CC500/512GB：3554/1853 3DTLC ,PCIe Gen3 x 4 NVMe1.3 for macOS
+* 硬盘1   : WD_BLACK SN770 M.2,SN770/1T ，PCIe Gen3 x 4 NVMe1.3 for macOS
 * 硬盘2   ：tigo 金泰克 SSD 120 GB/固态硬盘 for Windows 10
  
 
